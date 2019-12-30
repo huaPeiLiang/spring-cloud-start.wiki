@@ -17,7 +17,7 @@ spring.cloud.config.server.native.search-locations=classpath:/config 指定配�
 
 4、因为我这里存储配置文件是在本项目的resources/config目录下，所以需要创建文件夹并新建配置文件。命名需要参考以下三个变量：
 * {application}映射到客户端的“spring.application.name”;
-* {profile}映射到客户端上的“spring.profiles.active”（逗号分隔列表）; 和
+* {profile}映射到客户端上的“spring.profiles.active”（逗号分隔列表）; 
 * {label}这是一个服务器端功能，标记“版本”的一组配置文件。
 
 5、以上config服务端配置完成。下面需要改造config客户端，使其能够访问并读取config服务端的配置。以hive项目为例，在pom中添加config依赖，（注意：这里添加的依赖和config服务端添加的有所不同）。

@@ -31,7 +31,7 @@ spring.cloud.config.server.native.search-locations=classpath:/config 指定配�
 
 6、在hive项目的resources目录下添加bootstarp配置文件。
 ```json
-EUREKA_SERVER=http://localhost:9001/eureka/
+EUREKA_SERVER=http://localhost:9991/eureka/
 eureka.client.serviceUrl.defaultZone=${EUREKA_SERVER}
 spring.cloud.config.discovery.enabled=true
 spring.cloud.config.discovery.serviceId=CONFIG-SERVER  需要请求的config-server服务名称

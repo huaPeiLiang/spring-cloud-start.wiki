@@ -2,7 +2,7 @@
 
 克隆我你将得到一个分布式系统。
 
-[架构图](img/Spring Cloud Start.png)
+![image](img/Spring Cloud Start.png)
 
 力量有限，如果有不好的地方请指出并谅解。感谢！
 

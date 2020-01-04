@@ -2,7 +2,7 @@
 
 克隆我你将得到一个分布式系统。
 
-![image](https://github.com/huaPeiLiang/spring-cloud-start.wiki.git/img/Spring Cloud Start.png)
+![image](https://raw.githubusercontent.com/wiki/huaPeiLiang/spring-cloud-start/img/Spring%20Cloud%20Start.png)
 
 
 力量有限，如果有不好的地方请指出并谅解。感谢！

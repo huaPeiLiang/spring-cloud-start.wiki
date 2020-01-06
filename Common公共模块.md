@@ -20,7 +20,7 @@
 
 3、也可以将common包发布到自己的maven仓库中，比如阿里的仓库服务、“Nexus Repository Manager“搭建的私服等等。使用这种方法引用的时候就需要配置获取的地址。详细配置可以参考它们的官方文档。
 
-已集成smtp、exchange邮件发送服务，代码参考common项目中com.start.util.MailUtil类。config中需要进行如下配置。
+* 已集成smtp、exchange邮件发送服务，代码参考common项目中com.start.util.MailUtil类。config中需要进行如下配置。
 ```json
 #smtp
 mail.smtp.host=smtp.exmail.qq.com
@@ -33,3 +33,4 @@ mail.exchange.user=xxx@xxx.com
 mail.exchange.password=password
 mail.exchange.server=outlook.live.com
 ```
+

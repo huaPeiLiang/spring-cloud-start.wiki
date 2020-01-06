@@ -1,1 +1,21 @@
-1、创建一个maven项目
+1、创建一个maven项目，在pom.xml中定义好项目名称、版本号、打包类型等。
+
+```json
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>com.start</groupId>
+    <artifactId>common</artifactId>
+    <version>1.0.1</version>
+    <packaging>jar</packaging>
+```
+
+2、在其他模块的pom.xml中引用common包依赖
+
+```json
+<dependency>
+        <groupId>com.start</groupId>
+        <artifactId>common</artifactId>
+        <version>1.0.1</version>
+</dependency>
+```
+
+3、也可以将common包发布到自己的maven仓库中，比如阿里的仓库服务、“Nexus Repository Manager“搭建的私服等等。使用这种方法引用的时候就需要配置获取的地址。详细配置可以参考它们的官方文档。

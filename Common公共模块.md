@@ -22,7 +22,7 @@
 
 ***
 
-* 已集成smtp、exchange邮件发送服务，代码参考common项目中com.start.util.MailUtil类。config中需要进行如下配置。
+* 已集成smtp、exchange邮件发送服务，代码参考common项目中com.start.util.MailUtil类。config中需要进行如下配置：
 ```json
 #smtp
 mail.smtp.host=smtp.exmail.qq.com
@@ -36,3 +36,13 @@ mail.exchange.password=password
 mail.exchange.server=outlook.live.com
 ```
 
+***
+
+* 已集成腾讯短信服务，代码参考common项目中com.start.util.SmsUtil类。config中需要进行如下配置：
+```json
+# sms
+sms.app.id=appId
+sms.app.key=appKey
+sms.template.id.bind.authentication=templateId
+sms.sign=sign
+```

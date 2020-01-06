@@ -50,3 +50,7 @@ sms.sign=sign
 ***
 
 * 已集成Apache Http远程调用，代码参考common项目中com.start.util.HttpsUtil类。
+
+***
+
+* 已集成itextpdf加水印、替换pdf文本信息功能，代码参考common项目中com.start.util.PdfUtil类。

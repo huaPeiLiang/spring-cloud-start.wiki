@@ -46,3 +46,7 @@ sms.app.key=appKey
 sms.template.id.bind.authentication=templateId
 sms.sign=sign
 ```
+
+***
+
+* 已集成Apache Http远程调用，代码参考common项目中com.start.util.HttpsUtils类。

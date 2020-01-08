@@ -54,4 +54,4 @@ hystrix.command.HiveApi#hystrixError().circuitBreaker.sleepWindowInMilliseconds=
 ```
 
 6、测试
-先启动eureka项目，然后启动config项目，最后启动facade、hive项目。调用http://localhost:8882/hystrix/error接口，在第三次的时候发现hystrix断路器打开。如果注释掉第5步的特殊配置，由于我们默认配置的请求数要求比较多，所以第三次不会出现hystrix断路器打开。
+先启动eureka项目，然后启动config项目，最后启动facade、hive项目。调用localhost:8882/hystrix/error接口，在第三次的时候发现hystrix断路器打开。如果注释掉第5步的特殊配置，由于我们默认配置的请求数要求比较多，所以第三次不会出现hystrix断路器打开。

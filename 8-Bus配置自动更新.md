@@ -1,4 +1,4 @@
-1、使用Bus的前提是项目中已经集成了RabbitMQ或Kafka消息中间件。本项目使用的RabbitMQ。
+1、使用Bus的前提是项目中已经集成了RabbitMQ或Kafka消息中间件。本项目使用的RabbitMQ。(在维护这篇文章时，只支持RabbitMQ和Kafka，2020-1-14)
 
 2、config配置中心添加Bus依赖
 ```json

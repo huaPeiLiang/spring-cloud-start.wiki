@@ -1,4 +1,5 @@
 1、如果我们需要监控Hive服务，那么Hive服务需要符合以下几个特点。
+
       * 使用了Hystrix
 ```json
 请参考6 Hystrix集成
@@ -39,6 +40,7 @@
 4、启动类添加@EnableHystrixDashboard注解。启动监控项目，访问monitor服务地址/hystrix看到监控界面表示成功。在第一个输入框中输入需要监控的服务地址，比如：http://localhost:8881/hystrix.stream。然后点击下方的Monitor Stream按钮即可进入数据可视化监控界面。
 
 5、如果Hive服务是个集群，如何监控所有的Hive服务？
+
    5.1、在监控服务中添加聚合依赖
 ```json
     <dependency>

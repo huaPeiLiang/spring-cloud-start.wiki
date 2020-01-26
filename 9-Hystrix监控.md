@@ -2,7 +2,7 @@
 
       * 使用了Hystrix
 ```json
-请参考[6 Hystrix集成](https://github.com/huaPeiLiang/spring-cloud-start/wiki/6-Hystrix%E9%9B%86%E6%88%90)
+请参考 《6 Hystrix集成》
 ```
 
       * 引用了spring-boot-starter-actuator依赖

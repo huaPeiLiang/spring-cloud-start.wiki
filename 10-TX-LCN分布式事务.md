@@ -1,7 +1,9 @@
 一、启动TM分布式事务
+
 首先需要下载TM并启动，可以从官网下载[TX-LCN官网](https://www.txlcn.org/zh-cn/index.html)。我这里使用的版本为最新的5.0.2，可以根据自己的需求进行选择性下载。下载完成后修改数据库及redis的连接，然后就可以直接启动了。启动完成后可以通过地址和端口访问TM的控制台。
 
 二、添加maven配置
+
 需要使用TX-LCN分布式事务的模块需要在pom文件中添加以下配置：
 
 ```json
@@ -32,6 +34,8 @@ tx-lcn.client.manager-address=127.0.0.1:8070
 
 测试：启动eureka、tx-lcn-one、tx-lcn-two项目。使用postman访问localhost:7001/account/transfer接口，该接口中已经手动抛错。
 
+*****
+
 创建Account表
 ```json
 CREATE TABLE `account` (
@@ -41,6 +45,8 @@ CREATE TABLE `account` (
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8
 ```
+
+*****
 
 创建TranRecord表
 ```json

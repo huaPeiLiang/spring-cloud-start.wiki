@@ -1,11 +1,11 @@
 1、如果我们需要监控Hive服务，那么Hive服务需要符合以下几个特点。
 
-      * 使用了Hystrix
+* 使用了Hystrix
 ```json
 请参考 《6 Hystrix集成》
 ```
 
-      * 引用了spring-boot-starter-actuator依赖
+* 引用了spring-boot-starter-actuator依赖
 ```json
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -13,7 +13,7 @@
         </dependency>
 ```
 
-      * 如果是2.0以上版本需要在启动类配置Servlet
+* 如果是2.0以上版本需要在启动类配置Servlet
 ```json
     @Bean
     public ServletRegistrationBean getServlet() {

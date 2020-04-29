@@ -29,6 +29,8 @@
 management.security.enabled=false
 # 开启消息跟踪
 spring.cloud.bus.trace.enabled=true
+# 暴露刷新配置接口
+management.endpoints.web.exposure.include=bus-refresh
 ```
 
 4、在需要更新配置的类上加上@RefreshScope注解。

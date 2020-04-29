@@ -35,4 +35,4 @@ management.endpoints.web.exposure.include=bus-refresh
 
 4、在需要更新配置的类上加上@RefreshScope注解。
 
-5、当config配置中心配置发生变化时，调用/actuator/bus-refresh接口即可完成自动更新。到此为止属于手动触发，自动触发机制可根据自己需要做调整。
+5、当config配置中心配置发生变化时，调用congfig客户端/actuator/bus-refresh接口即可完成自动更新。到此为止属于手动触发，自动触发机制可根据自己需要做调整。
